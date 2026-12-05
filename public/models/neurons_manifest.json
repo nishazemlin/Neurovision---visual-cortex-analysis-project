@@ -1,0 +1,106 @@
+{
+ "schema": "microns-neuron-sources/1",
+ "generated": "2026-11-25T06:21:51Z",
+ "dataset": {
+  "name": "MICrONS minnie65",
+  "portal": "https://www.microns-explorer.org/"
+ },
+ "access_status": {
+  "resolved": false,
+  "n_resolved": 0,
+  "n_total": 6,
+  "token_supplied": false
+ },
+ "sources": [
+  {
+   "index": 1,
+   "label": "Neuron Source 1",
+   "state_id": "6096465278009344",
+   "state_api_url": "https://global.daf-apis.com/nglstate/api/v1/6096465278009344",
+   "neuroglancer_url": "https://ngl.microns-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/6096465278009344",
+   "status": "unavailable",
+   "status_reason": "state 6096465278009344: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (host accounts.google.com not on the allowlist)>",
+   "segment_ids": null,
+   "segmentation_source": null,
+   "mesh": null,
+   "coordinates": null,
+   "voxel_size_nm": null,
+   "provenance": null
+  },
+  {
+   "index": 2,
+   "label": "Neuron Source 2",
+   "state_id": "4942152711274496",
+   "state_api_url": "https://global.daf-apis.com/nglstate/api/v1/4942152711274496",
+   "neuroglancer_url": "https://ngl.microns-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4942152711274496",
+   "status": "unavailable",
+   "status_reason": "state 4942152711274496: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (host accounts.google.com not on the allowlist)>",
+   "segment_ids": null,
+   "segmentation_source": null,
+   "mesh": null,
+   "coordinates": null,
+   "voxel_size_nm": null,
+   "provenance": null
+  },
+  {
+   "index": 3,
+   "label": "Neuron Source 3",
+   "state_id": "6319222305587200",
+   "state_api_url": "https://global.daf-apis.com/nglstate/api/v1/6319222305587200",
+   "neuroglancer_url": "https://ngl.microns-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/6319222305587200",
+   "status": "unavailable",
+   "status_reason": "state 6319222305587200: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (host accounts.google.com not on the allowlist)>",
+   "segment_ids": null,
+   "segmentation_source": null,
+   "mesh": null,
+   "coordinates": null,
+   "voxel_size_nm": null,
+   "provenance": null
+  },
+  {
+   "index": 4,
+   "label": "Neuron Source 4",
+   "state_id": "4769543319191552",
+   "state_api_url": "https://global.daf-apis.com/nglstate/api/v1/4769543319191552",
+   "neuroglancer_url": "https://ngl.microns-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4769543319191552",
+   "status": "unavailable",
+   "status_reason": "state 4769543319191552: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (host accounts.google.com not on the allowlist)>",
+   "segment_ids": null,
+   "segmentation_source": null,
+   "mesh": null,
+   "coordinates": null,
+   "voxel_size_nm": null,
+   "provenance": null
+  },
+  {
+   "index": 5,
+   "label": "Neuron Source 5",
+   "state_id": "6462566771982336",
+   "state_api_url": "https://global.daf-apis.com/nglstate/api/v1/6462566771982336",
+   "neuroglancer_url": "https://ngl.microns-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/6462566771982336",
+   "status": "unavailable",
+   "status_reason": "state 6462566771982336: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (host accounts.google.com not on the allowlist)>",
+   "segment_ids": null,
+   "segmentation_source": null,
+   "mesh": null,
+   "coordinates": null,
+   "voxel_size_nm": null,
+   "provenance": null
+  },
+  {
+   "index": 6,
+   "label": "Neuron Source 6",
+   "state_id": "4807832172494848",
+   "state_api_url": "https://global.daf-apis.com/nglstate/api/v1/4807832172494848",
+   "neuroglancer_url": "https://ngl.microns-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/4807832172494848",
+   "status": "unavailable",
+   "status_reason": "state 4807832172494848: URLError: <urlopen error Tunnel connection failed: 403 Forbidden (host accounts.google.com not on the allowlist)>",
+   "segment_ids": null,
+   "segmentation_source": null,
+   "mesh": null,
+   "coordinates": null,
+   "voxel_size_nm": null,
+   "provenance": null
+  }
+ ]
+}

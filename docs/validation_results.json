@@ -1,0 +1,715 @@
+{
+ "checks": [
+  {
+   "case": "A1",
+   "check": "scene groups (low, high)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A1",
+   "check": "experiment ids and order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A1",
+   "check": "cells per experiment",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A1",
+   "check": "low_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A1",
+   "check": "high_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A1",
+   "check": "difference_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A1",
+   "check": "observed mean difference",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A1",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A1",
+   "check": "null distribution (10,000 values, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A2",
+   "check": "scene groups (low, high)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A2",
+   "check": "experiment ids and order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A2",
+   "check": "cells per experiment",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A2",
+   "check": "low_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A2",
+   "check": "high_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A2",
+   "check": "difference_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A2",
+   "check": "observed mean difference",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A2",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A2",
+   "check": "null distribution (10,000 values, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A3",
+   "check": "experiment ids and order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A3",
+   "check": "bottom_scenes_property",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A3",
+   "check": "top_scenes_property",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A3",
+   "check": "difference",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A3",
+   "check": "group scene table",
+   "pass": true,
+   "detail": "max |diff| = 4.44e-16"
+  },
+  {
+   "case": "A3",
+   "check": "group top scenes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A3",
+   "check": "group bottom scenes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A3",
+   "check": "observed mean difference",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A3",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A3",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A3",
+   "check": "3D activity values == notebook 04 group scene table",
+   "pass": true,
+   "detail": "max |diff| = 4.44e-16"
+  },
+  {
+   "case": "A3",
+   "check": "3D normalised values = value / shared scale",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A4",
+   "check": "experiment ids and order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A4",
+   "check": "bottom_scenes_property",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A4",
+   "check": "top_scenes_property",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A4",
+   "check": "difference",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A4",
+   "check": "group scene table",
+   "pass": true,
+   "detail": "max |diff| = 4.44e-16"
+  },
+  {
+   "case": "A4",
+   "check": "group top scenes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A4",
+   "check": "group bottom scenes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A4",
+   "check": "observed mean difference",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "A4",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A4",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "A4",
+   "check": "3D activity values == notebook 04 group scene table",
+   "pass": true,
+   "detail": "max |diff| = 4.44e-16"
+  },
+  {
+   "case": "A4",
+   "check": "3D normalised values = value / shared scale",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1",
+   "check": "notebook 00 Pearson r",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "scene groups (low, high)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "experiment ids and order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "cells per experiment",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "low_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "high_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "difference_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "observed mean difference",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/rms_contrast",
+   "check": "null distribution (10,000 values, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "scene groups (low, high)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "experiment ids and order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "cells per experiment",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "low_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "high_group_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "difference_mean",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "observed mean difference",
+   "pass": true,
+   "detail": "max |diff| = 5.55e-17"
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "B1/high_sf",
+   "check": "null distribution (10,000 values, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "group_1 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "group_1 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C1",
+   "check": "group_2 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "group_2 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C1",
+   "check": "observed difference (G2 - G1)",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C1",
+   "check": "independent p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "group_1 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "group_1 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "group_2 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C1",
+   "check": "group_2 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "group_1 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "group_1 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C2",
+   "check": "group_2 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "group_2 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C2",
+   "check": "observed difference (G2 - G1)",
+   "pass": true,
+   "detail": "max |diff| = 5.55e-17"
+  },
+  {
+   "case": "C2",
+   "check": "independent p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "group_1 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "group_1 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "group_2 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C2",
+   "check": "group_2 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C3",
+   "check": "group 1 experiment values",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C3",
+   "check": "group 2 experiment values",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C3",
+   "check": "cell-level values (histogram)",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C3",
+   "check": "observed difference",
+   "pass": true,
+   "detail": "max |diff| = 1.67e-16"
+  },
+  {
+   "case": "C3",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C3",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C4",
+   "check": "group 1 experiment values",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C4",
+   "check": "group 2 experiment values",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C4",
+   "check": "cell-level values (histogram)",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "C4",
+   "check": "observed difference",
+   "pass": true,
+   "detail": "max |diff| = 1.78e-15"
+  },
+  {
+   "case": "C4",
+   "check": "p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "C4",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1",
+   "check": "notebook 00 Pearson r",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_1 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_1 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_2 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_2 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "observed difference (G2 - G1)",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "independent p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_1 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_1 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_2 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/rms_contrast",
+   "check": "group_2 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_1 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_1 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_2 experiment ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_2 differences",
+   "pass": true,
+   "detail": "max |diff| = 0"
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "observed difference (G2 - G1)",
+   "pass": true,
+   "detail": "max |diff| = 5.55e-17"
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "independent p-value (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_1 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_1 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_2 vs zero p-value (context test, exact)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "D1/homogeneity_mouse",
+   "check": "group_2 vs zero null distribution (exact)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "n_checks": 118,
+ "n_failed": 0,
+ "mode": "exact"
+}

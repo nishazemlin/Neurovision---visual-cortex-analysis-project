@@ -1,0 +1,414 @@
+{
+ "areas": [
+  "VISal",
+  "VISl",
+  "VISp"
+ ],
+ "cre_lines": [
+  "Cux2-CreERT2",
+  "Emx1-IRES-Cre",
+  "Pvalb-IRES-Cre",
+  "Rorb-IRES2-Cre",
+  "Slc17a7-IRES2-Cre",
+  "Sst-IRES-Cre",
+  "Vip-IRES-Cre"
+ ],
+ "depths": [
+  175,
+  185,
+  195,
+  200,
+  205,
+  225,
+  250,
+  265,
+  275,
+  276,
+  285,
+  350,
+  365,
+  375
+ ],
+ "n_scenes": 118,
+ "n_experiments_total": 211,
+ "n_cells_total": 22000,
+ "properties": [
+  "mean_luminance",
+  "rms_contrast",
+  "edge_density",
+  "boundary_density",
+  "homogeneity",
+  "horizontal_features",
+  "vertical_features",
+  "diagonal_features",
+  "low_spatial_freq_fraction",
+  "medium_spatial_freq_fraction",
+  "high_spatial_freq_fraction",
+  "mean_luminance_mouse",
+  "rms_contrast_mouse",
+  "edge_density_mouse",
+  "boundary_density_mouse",
+  "homogeneity_mouse",
+  "horizontal_features_mouse",
+  "vertical_features_mouse",
+  "diagonal_features_mouse",
+  "low_spatial_freq_fraction_mouse",
+  "medium_spatial_freq_fraction_mouse",
+  "high_spatial_freq_fraction_mouse"
+ ],
+ "disabled_properties": [
+  "edge_density_mouse"
+ ],
+ "max_number_of_scenes": 59,
+ "response_measures": [
+  "mean",
+  "best"
+ ],
+ "alternatives": [
+  "greater",
+  "less",
+  "two-sided"
+ ],
+ "default_seed": 2026,
+ "default_permutations": 10000,
+ "groups": [
+  {
+   "area": "VISal",
+   "cre_line": "Cux2-CreERT2",
+   "cell_class": "excitatory",
+   "n_experiments": 13,
+   "n_cells": 1909,
+   "depths": {
+    "175": 6,
+    "275": 6,
+    "276": 1
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISal",
+   "cre_line": "Emx1-IRES-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 7,
+   "n_cells": 1116,
+   "depths": {
+    "175": 2,
+    "265": 1,
+    "275": 1,
+    "365": 1,
+    "375": 2
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISal",
+   "cre_line": "Rorb-IRES2-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 6,
+   "n_cells": 791,
+   "depths": {
+    "275": 6
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISal",
+   "cre_line": "Slc17a7-IRES2-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 2,
+   "n_cells": 280,
+   "depths": {
+    "175": 1,
+    "275": 1
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISal",
+   "cre_line": "Sst-IRES-Cre",
+   "cell_class": "inhibitory",
+   "n_experiments": 1,
+   "n_cells": 18,
+   "depths": {
+    "275": 1
+   },
+   "reporter_lines": [
+    "Ai148(TIT2L-GC6f-ICL-tTA2)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISl",
+   "cre_line": "Cux2-CreERT2",
+   "cell_class": "excitatory",
+   "n_experiments": 11,
+   "n_cells": 1844,
+   "depths": {
+    "175": 6,
+    "275": 5
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISl",
+   "cre_line": "Emx1-IRES-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 8,
+   "n_cells": 1355,
+   "depths": {
+    "175": 5,
+    "275": 3
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISl",
+   "cre_line": "Pvalb-IRES-Cre",
+   "cell_class": "inhibitory",
+   "n_experiments": 5,
+   "n_cells": 102,
+   "depths": {
+    "275": 5
+   },
+   "reporter_lines": [
+    "Ai162(TIT2L-GC6s-ICL-tTA2)"
+   ],
+   "indicators": [
+    "GCaMP6s"
+   ]
+  },
+  {
+   "area": "VISl",
+   "cre_line": "Rorb-IRES2-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 6,
+   "n_cells": 753,
+   "depths": {
+    "275": 6
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISl",
+   "cre_line": "Slc17a7-IRES2-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 16,
+   "n_cells": 2110,
+   "depths": {
+    "175": 6,
+    "275": 5,
+    "375": 5
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISl",
+   "cre_line": "Sst-IRES-Cre",
+   "cell_class": "inhibitory",
+   "n_experiments": 15,
+   "n_cells": 168,
+   "depths": {
+    "250": 2,
+    "275": 6,
+    "375": 7
+   },
+   "reporter_lines": [
+    "Ai148(TIT2L-GC6f-ICL-tTA2)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISl",
+   "cre_line": "Vip-IRES-Cre",
+   "cell_class": "inhibitory",
+   "n_experiments": 17,
+   "n_cells": 222,
+   "depths": {
+    "175": 8,
+    "250": 1,
+    "275": 8
+   },
+   "reporter_lines": [
+    "Ai148(TIT2L-GC6f-ICL-tTA2)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISp",
+   "cre_line": "Cux2-CreERT2",
+   "cell_class": "excitatory",
+   "n_experiments": 16,
+   "n_cells": 3424,
+   "depths": {
+    "175": 8,
+    "275": 8
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISp",
+   "cre_line": "Emx1-IRES-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 10,
+   "n_cells": 1894,
+   "depths": {
+    "175": 3,
+    "275": 3,
+    "375": 4
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISp",
+   "cre_line": "Pvalb-IRES-Cre",
+   "cell_class": "inhibitory",
+   "n_experiments": 16,
+   "n_cells": 220,
+   "depths": {
+    "175": 2,
+    "185": 1,
+    "195": 1,
+    "200": 1,
+    "225": 1,
+    "275": 7,
+    "375": 3
+   },
+   "reporter_lines": [
+    "Ai162(TIT2L-GC6s-ICL-tTA2)"
+   ],
+   "indicators": [
+    "GCaMP6s"
+   ]
+  },
+  {
+   "area": "VISp",
+   "cre_line": "Rorb-IRES2-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 8,
+   "n_cells": 1404,
+   "depths": {
+    "275": 8
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISp",
+   "cre_line": "Slc17a7-IRES2-Cre",
+   "cell_class": "excitatory",
+   "n_experiments": 20,
+   "n_cells": 3991,
+   "depths": {
+    "175": 7,
+    "205": 2,
+    "275": 6,
+    "375": 5
+   },
+   "reporter_lines": [
+    "Ai93(TITL-GCaMP6f)",
+    "Ai94(TITL-GCaMP6s)"
+   ],
+   "indicators": [
+    "GCaMP6f",
+    "GCaMP6s"
+   ]
+  },
+  {
+   "area": "VISp",
+   "cre_line": "Sst-IRES-Cre",
+   "cell_class": "inhibitory",
+   "n_experiments": 17,
+   "n_cells": 182,
+   "depths": {
+    "265": 1,
+    "275": 7,
+    "285": 1,
+    "350": 2,
+    "375": 6
+   },
+   "reporter_lines": [
+    "Ai148(TIT2L-GC6f-ICL-tTA2)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  },
+  {
+   "area": "VISp",
+   "cre_line": "Vip-IRES-Cre",
+   "cell_class": "inhibitory",
+   "n_experiments": 17,
+   "n_cells": 217,
+   "depths": {
+    "175": 9,
+    "275": 8
+   },
+   "reporter_lines": [
+    "Ai148(TIT2L-GC6f-ICL-tTA2)"
+   ],
+   "indicators": [
+    "GCaMP6f"
+   ]
+  }
+ ]
+}

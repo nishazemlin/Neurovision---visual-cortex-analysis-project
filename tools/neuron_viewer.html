@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>MICrONS neuron reconstructions</title>
+<!--
+  neuron_viewer.html - interactive 3D previews of the MICrONS reconstructions.
+
+  Reads assets/neurons/neurons_manifest.json and renders one card per source.
+
+    status "ok"          -> a real WebGL preview of that source's own GLB,
+                            orbit/zoom enabled, segment ids shown
+    status "unavailable" -> an explicit unavailable panel stating why, with a
+                            working link to the original Neuroglancer state
+
+  There is deliberately no fallback geometry. If a mesh is missing the card
+  says so; it never renders a stand-in neuron, because a plausible-looking
+  shape that is not the recorded cell is worse than an honest gap.
+
+  Contexts are created lazily (IntersectionObserver) so six previews do not
+  exhaust the browser's WebGL context budget.
+-->
+<style>
+  :root { --bg:#101418; --card:#171c22; --line:#2a323c; --text:#e6edf3;
+          --muted:#9aa7b4; --warn:#d9822b; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; padding:24px; }
+  h1 { font-size:18px; font-weight:600; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 20px; font-size:13px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px;
+          overflow:hidden; display:flex; flex-direction:column; }
+  .card h2 { font-size:14px; margin:0; padding:10px 12px; border-bottom:1px solid var(--line);
+             display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .badge { font-size:11px; padding:2px 7px; border-radius:999px; font-weight:600; }
+  .badge.ok { background:#13341f; color:#5fd48a; }
+  .badge.unavailable { background:#3a2a12; color:var(--warn); }
+  .viewport { height:260px; position:relative; background:#0b0e12; }
+  .viewport canvas { display:block; width:100%; height:100%; }
+  .unavailable-panel { height:260px; display:flex; flex-direction:column; gap:10px;
+        align-items:center; justify-content:center; text-align:center; padding:18px;
+        background:repeating-linear-gradient(45deg,#12171d,#12171d 10px,#141a21 10px,#141a21 20px); }
+  .unavailable-panel .mark { font-size:22px; color:var(--warn); }
+  .unavailable-panel .why { color:var(--muted); font-size:12px; max-width:38ch; }
+  .meta { padding:10px 12px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); }
+  .meta dt { color:var(--muted); font-size:11px; text-transform:uppercase;
+             letter-spacing:.04em; margin-top:6px; }
+  .meta dd { margin:0; color:var(--text); font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+             font-size:11px; word-break:break-all; }
+  a { color:#6cb6ff; }
+  .btn { display:inline-block; margin-top:4px; padding:6px 11px; border:1px solid var(--line);
+         border-radius:6px; text-decoration:none; font-size:12px; }
+  .btn:hover { background:#1e252d; }
+  .hint { font-size:11px; color:var(--muted); padding:0 12px 10px; }
+</style>
+
+<h1>MICrONS neuron reconstructions</h1>
+<p class="sub">Each preview is the reconstruction stored in its own saved Neuroglancer state.
+Sources that could not be resolved are shown as unavailable, never as substitute geometry.</p>
+<div class="grid" id="grid"></div>
+
+<script type="importmap">
+{ "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const MANIFEST = 'assets/neurons/neurons_manifest.json';
+const MESH_DIR = 'assets/neurons/';
+const PALETTE  = [0x4fa3d1, 0x7bc96f, 0xe0884a, 0xb58cd6, 0x58c4c4, 0xd77a9a];
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g,
+  c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function card(src, colour) {
+  const el = document.createElement('section');
+  el.className = 'card';
+  const ok = src.status === 'ok' && src.mesh && src.mesh.file;
+  const ids = (src.segment_ids || []);
+
+  el.innerHTML = `
+    <h2><span>${esc(src.label)}</span>
+        <span class="badge ${esc(src.status)}">${esc(src.status)}</span></h2>
+    ${ok ? '<div class="viewport"></div>'
+         : `<div class="unavailable-panel">
+              <div class="mark">&#9888;</div>
+              <div><strong>Reconstruction not loaded</strong></div>
+              <div class="why">${esc(src.status_reason || 'The saved state could not be read.')}</div>
+              <a class="btn" href="${esc(src.neuroglancer_url)}" target="_blank"
+                 rel="noopener noreferrer">Open in Neuroglancer &#8599;</a>
+            </div>` }
+    <div class="meta">
+      <dl>
+        <dt>State id</dt><dd>${esc(src.state_id)}</dd>
+        <dt>Segment id${ids.length === 1 ? '' : 's'}</dt>
+        <dd>${ids.length ? ids.map(esc).join('<br>') : '&mdash; not retrieved &mdash;'}</dd>
+        ${src.segmentation_source ? `<dt>Segmentation source</dt>
+          <dd>${esc(src.segmentation_source)}</dd>` : ''}
+        ${src.voxel_size_nm ? `<dt>Voxel size (nm)</dt>
+          <dd>${src.voxel_size_nm.map(v => (+v).toFixed(1)).join(' &times; ')}</dd>` : ''}
+        ${src.mesh ? `<dt>Geometry</dt><dd>${src.mesh.segments
+            .map(s => `${esc(s.segment_id)}: ${s.n_faces.toLocaleString()} faces`)
+            .join('<br>')} &middot; ${esc(src.mesh.units)}, ${esc(src.mesh.up_axis)}-up</dd>` : ''}
+      </dl>
+      <a href="${esc(src.neuroglancer_url)}" target="_blank" rel="noopener noreferrer">
+        Verify at the source &#8599;</a>
+    </div>
+    ${ok ? '<div class="hint">drag to rotate &middot; scroll to zoom</div>' : ''}`;
+
+  if (ok) initViewport(el.querySelector('.viewport'), MESH_DIR + src.mesh.file, colour, src);
+  return el;
+}
+
+function initViewport(host, url, colour, src) {
+  let started = false;
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(e => e.isIntersecting) && !started) { started = true; observer.disconnect(); start(); }
+  }, { rootMargin: '200px' });
+  observer.observe(host);
+
+  function start() {
+    const w = host.clientWidth, h = host.clientHeight;
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.setSize(w, h);
+    host.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b0e12);
+    scene.add(new THREE.AmbientLight(0xffffff, 0.65));
+    const key = new THREE.DirectionalLight(0xffffff, 1.1); key.position.set(1, 1, 1);
+    scene.add(key);
+
+    const camera = new THREE.PerspectiveCamera(42, w / h, 0.001, 5000);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+
+    new GLTFLoader().load(url, gltf => {
+      const root = gltf.scene;
+      root.traverse(o => {
+        if (o.isMesh) {
+          o.material = new THREE.MeshStandardMaterial(
+            { color: colour, roughness: 0.55, metalness: 0.0,
+              side: THREE.DoubleSide, flatShading: false });
+        }
+      });
+      // Frame the reconstruction at its real scale; do not rescale geometry.
+      const box = new THREE.Box3().setFromObject(root);
+      const size = box.getSize(new THREE.Vector3());
+      const mid  = box.getCenter(new THREE.Vector3());
+      root.position.sub(mid);                       // centre for orbiting only
+      scene.add(root);
+      const radius = Math.max(size.x, size.y, size.z) || 1;
+      camera.position.set(radius * 1.1, radius * 0.7, radius * 1.5);
+      camera.near = radius / 500; camera.far = radius * 60;
+      camera.updateProjectionMatrix();
+      controls.target.set(0, 0, 0); controls.update();
+      (function loop() {
+        requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera);
+      })();
+    }, undefined, err => {
+      // A load failure must read as unavailable, not as an empty black box.
+      host.outerHTML = `<div class="unavailable-panel">
+          <div class="mark">&#9888;</div>
+          <div><strong>Mesh failed to load</strong></div>
+          <div class="why">${esc(url)} &mdash; ${esc(err && err.message || 'unknown error')}</div>
+          <a class="btn" href="${esc(src.neuroglancer_url)}" target="_blank"
+             rel="noopener noreferrer">Open in Neuroglancer &#8599;</a></div>`;
+    });
+
+    addEventListener('resize', () => {
+      const nw = host.clientWidth, nh = host.clientHeight;
+      if (!nw || !nh) return;
+      camera.aspect = nw / nh; camera.updateProjectionMatrix(); renderer.setSize(nw, nh);
+    });
+  }
+}
+
+fetch(MANIFEST).then(r => {
+  if (!r.ok) throw new Error(`${MANIFEST}: HTTP ${r.status}`);
+  return r.json();
+}).then(m => {
+  const grid = document.getElementById('grid');
+  (m.sources || []).forEach((s, i) => grid.appendChild(card(s, PALETTE[i % PALETTE.length])));
+  if (m.access_status && !m.access_status.resolved) {
+    const note = document.createElement('p');
+    note.className = 'sub';
+    note.innerHTML = `<strong>${m.access_status.n_resolved ?? 0} of
+      ${m.access_status.n_total ?? (m.sources || []).length}</strong> reconstructions resolved.
+      ${esc(m.access_status.detail || '')}`;
+    document.body.insertBefore(note, grid);
+  }
+}).catch(e => {
+  document.getElementById('grid').innerHTML =
+    `<section class="card"><h2>Manifest unavailable
+       <span class="badge unavailable">error</span></h2>
+     <div class="unavailable-panel"><div class="mark">&#9888;</div>
+       <div class="why">${esc(e.message)}</div></div></section>`;
+});
+</script>

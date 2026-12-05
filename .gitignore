@@ -1,0 +1,6 @@
+runs/
+__pycache__/
+*.pyc
+datasets/raw/scene_response_matrix_naturalscenes_mean.csv
+datasets/raw/cell_metadata.csv
+datasets/raw/natural_scenes_images/
