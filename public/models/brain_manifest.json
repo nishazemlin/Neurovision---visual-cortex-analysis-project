@@ -1,0 +1,261 @@
+{
+ "source": "v19d82f5a_annotations_compressed_10.nii.gz",
+ "atlas": "Allen Mouse Common Coordinate Framework v3, 10 um",
+ "label_encoding": "1-based rank of CCF structure id, ascending",
+ "label_encoding_verified": {
+  "largest_structure": "CP",
+  "largest_volume_mm3": 26.019776000000004,
+  "most_anterior": [
+   "onl",
+   "MOBipl",
+   "MOBmi"
+  ],
+  "most_posterior": [
+   "PYR",
+   "SPVC",
+   "FOTU"
+  ]
+ },
+ "units": "mm",
+ "coordinate_frame": {
+  "description": "centred on the volume, right-handed, Y-up",
+  "x": "+right (ML)",
+  "y": "+dorsal (DV)",
+  "z": "+anterior (AP)",
+  "voxel_mm": 0.01,
+  "volume_shape_vox": [
+   1320,
+   800,
+   1140
+  ]
+ },
+ "files": {
+  "glb": "brain_regions.glb",
+  "obj": [
+   "brain_shell.obj",
+   "VISp.obj",
+   "VISl.obj",
+   "VISal.obj"
+  ]
+ },
+ "regions": [
+  {
+   "name": "brain_shell",
+   "acronym": null,
+   "structure_id": null,
+   "colour_hex": "D3D3D3",
+   "volume_mm3": 505.8964480000001,
+   "n_vertices": 29996,
+   "n_faces": 60000,
+   "role": "context",
+   "opacity_hint": 0.12
+  },
+  {
+   "name": "VISp",
+   "acronym": "VISp",
+   "structure_id": 385,
+   "structure_name": "Primary visual area",
+   "colour_hex": "1F78B4",
+   "ccf_colour_hex": "08858C",
+   "volume_mm3": 7.072776000000001,
+   "layers": [
+    {
+     "acronym": "VISp1",
+     "volume_mm3": 1.2623760000000002
+    },
+    {
+     "acronym": "VISp2/3",
+     "volume_mm3": 1.9987760000000003
+    },
+    {
+     "acronym": "VISp4",
+     "volume_mm3": 1.023608
+    },
+    {
+     "acronym": "VISp5",
+     "volume_mm3": 1.5523760000000002
+    },
+    {
+     "acronym": "VISp6a",
+     "volume_mm3": 1.0707280000000001
+    },
+    {
+     "acronym": "VISp6b",
+     "volume_mm3": 0.16491200000000003
+    }
+   ],
+   "n_vertices": 12504,
+   "n_faces": 25000,
+   "bounds_mm": [
+    [
+     -3.644325176690519,
+     1.6849815082223762,
+     -3.777596572065711
+    ],
+    [
+     3.64326651901471,
+     3.6459766185031945,
+     -1.0779254150549151
+    ]
+   ],
+   "centroid_mm": [
+    -0.00041742332128908165,
+    2.788511154257417,
+    -2.491867363311907
+   ],
+   "role": "selectable",
+   "dataset": {
+    "n_experiments": 104,
+    "n_cells": 11332,
+    "cre_lines": [
+     "Cux2-CreERT2",
+     "Emx1-IRES-Cre",
+     "Pvalb-IRES-Cre",
+     "Rorb-IRES2-Cre",
+     "Slc17a7-IRES2-Cre",
+     "Sst-IRES-Cre",
+     "Vip-IRES-Cre"
+    ]
+   }
+  },
+  {
+   "name": "VISl",
+   "acronym": "VISl",
+   "structure_id": 409,
+   "structure_name": "Lateral visual area",
+   "colour_hex": "33A02C",
+   "ccf_colour_hex": "08858C",
+   "volume_mm3": 1.2257840000000002,
+   "layers": [
+    {
+     "acronym": "VISl1",
+     "volume_mm3": 0.18540000000000004
+    },
+    {
+     "acronym": "VISl2/3",
+     "volume_mm3": 0.30144000000000004
+    },
+    {
+     "acronym": "VISl4",
+     "volume_mm3": 0.17912800000000004
+    },
+    {
+     "acronym": "VISl5",
+     "volume_mm3": 0.31434400000000007
+    },
+    {
+     "acronym": "VISl6a",
+     "volume_mm3": 0.20716800000000005
+    },
+    {
+     "acronym": "VISl6b",
+     "volume_mm3": 0.038304000000000005
+    }
+   ],
+   "n_vertices": 12504,
+   "n_faces": 25000,
+   "bounds_mm": [
+    [
+     -4.096440141062822,
+     1.4654957553459478,
+     -3.4218774274077965
+    ],
+    [
+     4.094283120866173,
+     2.8971884701545547,
+     -1.8155659911022803
+    ]
+   ],
+   "centroid_mm": [
+    -0.001200118754048903,
+    2.1643778830961744,
+    -2.4962363018994314
+   ],
+   "role": "selectable",
+   "dataset": {
+    "n_experiments": 78,
+    "n_cells": 6554,
+    "cre_lines": [
+     "Cux2-CreERT2",
+     "Emx1-IRES-Cre",
+     "Pvalb-IRES-Cre",
+     "Rorb-IRES2-Cre",
+     "Slc17a7-IRES2-Cre",
+     "Sst-IRES-Cre",
+     "Vip-IRES-Cre"
+    ]
+   }
+  },
+  {
+   "name": "VISal",
+   "acronym": "VISal",
+   "structure_id": 402,
+   "structure_name": "Anterolateral visual area",
+   "colour_hex": "E6550D",
+   "ccf_colour_hex": "08858C",
+   "volume_mm3": 0.7584000000000001,
+   "layers": [
+    {
+     "acronym": "VISal1",
+     "volume_mm3": 0.11791200000000002
+    },
+    {
+     "acronym": "VISal2/3",
+     "volume_mm3": 0.19942400000000005
+    },
+    {
+     "acronym": "VISal4",
+     "volume_mm3": 0.10413600000000002
+    },
+    {
+     "acronym": "VISal5",
+     "volume_mm3": 0.20296800000000004
+    },
+    {
+     "acronym": "VISal6a",
+     "volume_mm3": 0.11173600000000002
+    },
+    {
+     "acronym": "VISal6b",
+     "volume_mm3": 0.022224000000000004
+    }
+   ],
+   "n_vertices": 12504,
+   "n_faces": 25000,
+   "bounds_mm": [
+    [
+     -4.273840754650175,
+     1.7056781215411954,
+     -2.035645594157696
+    ],
+    [
+     4.272309395913078,
+     2.943659409135498,
+     -1.2359364611419528
+    ]
+   ],
+   "centroid_mm": [
+    0.00032317712762349436,
+    2.3190099099270456,
+    -1.6714804144732092
+   ],
+   "role": "selectable",
+   "dataset": {
+    "n_experiments": 29,
+    "n_cells": 4114,
+    "cre_lines": [
+     "Cux2-CreERT2",
+     "Emx1-IRES-Cre",
+     "Rorb-IRES2-Cre",
+     "Slc17a7-IRES2-Cre",
+     "Sst-IRES-Cre"
+    ]
+   }
+  }
+ ],
+ "notes": [
+  "The dataset has no per-cell CCF coordinates, so neurons cannot be placed individually in this volume; colour the three area meshes by experiment or cell count instead.",
+  "Both hemispheres are included in each region mesh.",
+  "colour_hex is a distinct display colour per area; the CCF palette gives all three the same colour (08858C), kept as ccf_colour_hex."
+ ]
+}
